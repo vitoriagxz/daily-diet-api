@@ -3,12 +3,19 @@
 API REST em Flask para controle de dieta diária.
 
 ## Rodar
+
 ```bash
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-python app.py        # http://127.0.0.1:5000
+python -m venv .venv
 ```
-Testes: `pip install pytest && pytest -q`
+
+Ative a venv:
+- Windows: `.venv\Scripts\activate`
+- Linux/Mac: `source .venv/bin/activate`
+
+```bash
+pip install -r requirements.txt
+python app.py   # http://127.0.0.1:5000
+```
 
 ## Rotas
 | Método | Rota | Descrição |
